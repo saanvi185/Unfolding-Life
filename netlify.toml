@@ -1,0 +1,4 @@
+# Plain static site: no framework, no package manager and no build step.
+# Netlify publishes the files in meenu-site/ exactly as they are.
+[build]
+  publish = "meenu-site"
