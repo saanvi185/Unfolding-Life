@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meenu | Happy Women, Full Lives</title>
+  <meta name="description" content="Meenu's vlogs on living a happier everyday life while juggling responsibilities: emotional wellbeing, travel and fashion." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="nav">
+    <a href="#home" class="logo">Unfolding Life - Meenu Bali</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#videos">Videos</a>
+      <a href="#favorites">Favorites</a>
+      <a href="#contact" class="nav-cta">Say hello</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Daily life · Wellbeing · Travel · Fashion</p>
+      <h1>Be happy inside,<br /><em>even on the busiest days.</em></h1>
+      <p class="lead">
+        Hi, I'm Meenu. I share simple ways for women to feel emotionally fulfilled
+        while handling everything life asks of us, with a little travel and
+        style along the way.
+      </p>
+      <div class="buttons">
+        <!-- TODO: replace # with her real links -->
+        <a class="btn btn-primary" href="https://www.youtube.com/@unfoldinglife_by_meenubali" target="_blank" rel="noopener">Watch on YouTube</a>
+        <a class="btn btn-secondary" href="https://www.instagram.com/unfoldinglife_by_meenubali/" target="_blank" rel="noopener">Follow on Instagram</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <!-- TODO: put her photo in an "images" folder and change the src below -->
+      <img src="images/meenupicture.jpg" alt="Meenu" onerror="this.style.display='none'; this.parentElement.classList.add('no-photo');" />
+      <span class="photo-hint">Add Meenu's photo here<br /><small>images/meenu.jpg</small></span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about">
+    <h2>A little about me</h2>
+    <p>
+      <!-- TODO: Meenu's own words go here -->
+      This is where Meenu tells her story: why she started vlogging, what
+      she believes about happiness and everyday balance, and what viewers can
+      expect from her channel. A few warm, personal sentences work best.
+    </p>
+    <ul class="pillars">
+      <li><span>🌸</span><strong>Emotional wellbeing</strong><br />Small habits for a lighter heart</li>
+      <li><span>✈️</span><strong>Travel</strong><br />Trips, tips and little escapes</li>
+      <li><span>👗</span><strong>Fashion</strong><br />Style that feels like you</li>
+      <li><span>🏡</span><strong>Daily life</strong><br />Making ordinary days better</li>
+    </ul>
+  </section>
+
+  <!-- VIDEOS -->
+  <section id="videos" class="section videos">
+    <h2>Latest videos</h2>
+    <p class="sub">Tap play, or visit the channel for more.</p>
+    <div class="video-grid" id="video-grid"></div>
+  </section>
+
+  <!-- AFFILIATE FAVORITES -->
+  <section id="favorites" class="section favorites">
+    <h2>My favorites</h2>
+    <p class="sub">Things I actually use and love.</p>
+    <p class="disclosure">
+      Some links below are affiliate links. If you buy through them, I may
+      earn a small commission at no extra cost to you. Thank you for
+      supporting my work 💜
+    </p>
+    <div class="filters" id="filters"></div>
+    <div class="fav-grid" id="fav-grid"></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <h2>Let's connect</h2>
+    <p>For collaborations, brand partnerships or just to say hi.</p>
+    <!-- TODO: replace with her real email -->
+    <a class="btn btn-primary" href="https://www.instagram.com/unfoldinglife_by_meenubali/">My Instagram</a>
+  </section>
+
+  <footer class="footer">
+    <div class="socials">
+      <!-- TODO: replace # with real links -->
+      <a href="https://www.youtube.com/@unfoldinglife_by_meenubali" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.instagram.com/unfoldinglife_by_meenubali/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    <p>© <span id="year"></span> Meenu. Made with love.</p>
+  </footer>
+
+  <script src="links.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
